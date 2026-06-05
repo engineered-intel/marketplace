@@ -1,0 +1,30 @@
+{
+  "name": "engineeredintel-ai",
+  "description": "Standardize integration tools and patterns powered by AI",
+  "owner": {
+    "name": "Alex Kachar",
+    "email": "alex@engineeredintel.com"
+  },
+  "plugins": [
+    {
+      "name": "etl-onboarding-pipeline",
+      "description": "ETL Onboarding for new / existing engagements",
+      "version": "1.1.0",
+      "source": "https://github.com/engineered-intel/etl-onboarding-pipeline",
+      "author": {
+        "name": "Alex Kachar",
+        "email": "alex@engineeredintel.com"
+      }
+    },
+    {
+      "name": "dev-environment-bootstrap",
+      "description": "Developer environment bootstrap — workstation readiness, Git setup, and product environment setup for engineered-intel repos",
+      "version": "0.1.0",
+      "source": "https://github.com/engineered-intel/dev-environment-bootstrap",
+      "author": {
+        "name": "Alex Kachar",
+        "email": "alex@engineeredintel.com"
+      }
+    }
+  ]
+}
