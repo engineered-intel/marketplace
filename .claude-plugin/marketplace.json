@@ -9,7 +9,7 @@
     {
       "name": "etl-onboarding-pipeline",
       "description": "ETL Onboarding for new / existing engagements",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "source": "https://github.com/engineered-intel/etl-onboarding-pipeline",
       "author": {
         "name": "Alex Kachar",
